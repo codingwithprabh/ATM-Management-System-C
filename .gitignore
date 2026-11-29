@@ -1,0 +1,13 @@
+# Generated account and transaction data
+Level-2-File-Handling/account.txt
+Level-2-File-Handling/transactions.txt
+
+# Compiled executable files
+*.exe
+*.out
+
+# Object files
+*.o
+
+# Temporary files
+*.tmp
